@@ -71,8 +71,8 @@ class Testing:
         self.check_button = tk.Checkbutton(self.root,
                                            text="I agree.",
                                            variable='x',
-                                           onvalue='1',
-                                           offvalue='0',
+                                           onvalue=1,
+                                           offvalue=0,
                                            command='display')
         self.check_button.pack()
 
@@ -98,7 +98,7 @@ class Testing:
         self.entry.delete(len(self.entry.get())-1, tk.END)
 
     def display(self):
-        if(self.x.get()==1):
+        if(self.x.get() == 1):
             print("You agree!")
 
         else:
