@@ -67,17 +67,19 @@ class Testing:
                                        text="Backspace",
                                        command=self.backspace)
         self.backspace_button.pack(side='right')
-
-        self.check_button = tk.Checkbutton(self.root,
+        
+        #broken
+        self.checkbox = tk.Checkbutton(self.root,
                                            text="I agree.",
                                            variable='x',
                                            onvalue=1,
                                            offvalue=0,
-                                           command='display')
-        self.check_button.pack()
+                                           command=self.display)
+        self.checkbox.pack()
 
         self.x = tk.IntVar()
-
+        #broken
+        
 
         self.root.mainloop()
 
@@ -96,12 +98,13 @@ class Testing:
 
     def backspace(self):
         self.entry.delete(len(self.entry.get())-1, tk.END)
-
+    
+    #broken
     def display(self):
         if(self.x.get() == 1):
             print("You agree!")
-
         else:
             print("You don't agree.")
-
+    #broken
+    
 Testing()
